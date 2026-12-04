@@ -1,0 +1,26 @@
+{
+  "op_id": "debt.snapshot-149345b531c0",
+  "operation": "debt.snapshot",
+  "created_at": "2026-12-04T20:08:45Z",
+  "agent": "saipen",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "cd50c1258518c2a9",
+  "preconditions": {
+    ".saipen/recovery/conformance/debt/DEBT-000002.json": ""
+  },
+  "read_preconditions": {},
+  "verification_policy": "none",
+  "status": "COMMITTED",
+  "progress_index": 1,
+  "targets": [
+    {
+      "path": ".saipen/recovery/conformance/debt/DEBT-000002.json",
+      "role": "report",
+      "action": "write",
+      "before_hash": "",
+      "after_hash": "dde903ba161809b5",
+      "applied": true
+    }
+  ]
+}

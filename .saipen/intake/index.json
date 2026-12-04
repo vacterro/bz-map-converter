@@ -1,0 +1,15 @@
+{
+  "active": {
+    "SRC-001": {
+      "linked_work": "T-1",
+      "source_sha256": "c20088843b9072cc03c32a842519744bf15fe9274dee710befcd7d789e8053eb"
+    },
+    "SRC-002": {
+      "linked_work": "T-2",
+      "source_sha256": "08df18599ab5e43fb8f36616cc7f7a9545612d7ef17ee140081a013d25937043"
+    }
+  },
+  "next_id": 3,
+  "schema_version": 1,
+  "tombstones": {}
+}

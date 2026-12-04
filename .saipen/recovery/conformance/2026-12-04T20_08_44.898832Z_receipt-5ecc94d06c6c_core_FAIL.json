@@ -1,0 +1,43 @@
+{
+  "blocking_findings": {
+    "problem_count": 1,
+    "problems": [
+      {
+        "category": null,
+        "credential": false,
+        "detail": "source freshness computation BLOCKED -- cannot stat/read fingerprint input V:\\___VAC\\__K\\__CODE\\_MISC\\_BZ_MAP_CONVERTER\\scratch\\re\\bz209.exe.id0: [Errno 13] Permission denied: 'V:\\\\___VAC\\\\__K\\\\__CODE",
+        "detail_hash": "8ec267da875365b9",
+        "finding_key": "76b48f23558dce11",
+        "rule_id": "unclassified",
+        "severity": "problem",
+        "subject_id": null,
+        "subject_kind": "global",
+        "subject_ref": null
+      }
+    ],
+    "ruleset_fingerprint": "d193e3bbf3d9069988ef06b263a3162b7394d87db0b1103dc05fb515961a8d69",
+    "ruleset_version": 2,
+    "status": "complete",
+    "warning_count": 1
+  },
+  "board_hash": "b8981d6ddf68955f",
+  "canonical_next_command": null,
+  "content_hash": "9cee3eb6b6738ce5",
+  "exit_code": 1,
+  "external_actions": [],
+  "gate": "core",
+  "install_fingerprint": "install-v1:b2bf451fb9a734f0661147974660b12091c5215afdf676619659ffb0a3735384",
+  "install_home": "C:\\ProgramData\\SAI\\SAIPEN\\runtime\\0698b87e7fb06bc2",
+  "kind": "conformance_receipt",
+  "log_hash": "b645669e172525ee",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "receipt_id": "receipt-5ecc94d06c6c",
+  "remediation_commands": [],
+  "schema_version": 2,
+  "source_head": "",
+  "source_tree_fingerprint": "",
+  "state_hash": "37057d7474f189c4",
+  "timestamp_utc": "2026-12-04T20:08:44.898832Z",
+  "validator_protocol_version": "1",
+  "verdict": "FAIL"
+}

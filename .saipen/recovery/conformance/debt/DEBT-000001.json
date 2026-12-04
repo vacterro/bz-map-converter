@@ -1,0 +1,51 @@
+{
+  "board_sha256": "44ec0f8067582740",
+  "bound_work": "T-1",
+  "bound_work_phase": "SCOUT",
+  "created_at": "2026-12-04T19:40:30Z",
+  "findings_digest": "4b3d096907ba8c35319e29eb63af9f56347b29a5d2714e2beff17cbebb8943b6",
+  "gate": "core",
+  "journal_op_id": "debt.snapshot-c5bca8e25850",
+  "log_fingerprint": "6292d6c758e89b7c",
+  "problem_count": 1,
+  "problems": [
+    {
+      "category": null,
+      "credential": false,
+      "detail": "source freshness computation BLOCKED -- cannot stat/read fingerprint input V:\\___VAC\\__K\\__CODE\\_MISC\\_BZ_MAP_CONVERTER\\scratch\\re\\bz185.exe.id0: [Errno 13] Permission denied: 'V:\\\\___VAC\\\\__K\\\\__CODE",
+      "detail_hash": "da57e04da572f97e",
+      "finding_key": "76b48f23558dce11",
+      "rule_id": "unclassified",
+      "severity": "problem",
+      "subject_id": null,
+      "subject_kind": "global",
+      "subject_ref": null
+    }
+  ],
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "reason": "pre-BUILD debt baseline for T-1",
+  "ruleset_fingerprint": "d193e3bbf3d9069988ef06b263a3162b7394d87db0b1103dc05fb515961a8d69",
+  "ruleset_version": 2,
+  "schema_version": 1,
+  "snapshot_id": "DEBT-000001",
+  "source_head": null,
+  "source_tree_fingerprint": null,
+  "state_sha256": "f149f4a07ce520db",
+  "validator_protocol_version": "1",
+  "warning_count": 1,
+  "warnings": [
+    {
+      "category": "no-conformance-record",
+      "credential": false,
+      "detail": "no LOG line records a conformance run in \u00a7 1.2's fixed form (`RUN: validate.py -> PASS` or `-> FAIL`), so \u00a7 1.10's `saipen status` has nothing to report under Conformance and a cold agent must either ",
+      "detail_hash": "0f511cf104b0873e",
+      "finding_key": "76b48f23558dce11",
+      "rule_id": "unclassified",
+      "severity": "warning",
+      "subject_id": null,
+      "subject_kind": "global",
+      "subject_ref": null
+    }
+  ]
+}

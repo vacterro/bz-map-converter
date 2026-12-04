@@ -1,0 +1,34 @@
+# >>> SAIPEN HYGIENE (managed) >>>
+# Disposable project workspace; promote durable evidence before cleanup.
+/_work/
+# <<< SAIPEN HYGIENE (managed) <<<
+
+# SAIPEN runtime namespace (machine-local; never release source) -- T-1435.
+# Durable protocol/evidence history (.saipen/evidence, archive, intake,
+# recovery/log-detail, recovery/board-compaction, recovery/conformance,
+# recovery/log-normalize, recovery/log-foreign-tail, extensions) stays
+# versioned; only the mechanics below are excluded.
+.saipen/locks/
+.saipen/cache/
+.saipen/recovery/ops/
+.saipen/recovery/settled-index/
+.saipen/recovery/board-terminal.json
+.saipen/recovery/legacy-staged-swept
+.saipen/snapshots/
+
+# >>> project publish rules (T-2 delivery) >>>
+# Third-party map data (user content, not ours to redistribute)
+/Lilypad1/
+/Lilypad_185/
+# Reverse-engineering scratch: game dumps + decompiled engine code stay local
+/scratch/
+# Build outputs; releases are published as GitHub artifacts, not in git
+/dist/
+/build/
+# Local-only strays
+/README1.md
+/start_screenshot.png
+# Python
+__pycache__/
+*.py[cod]
+# <<< project publish rules <<<

@@ -1,0 +1,31 @@
+{
+  "linked_work": "T-2",
+  "receipt_id": "SRC-002",
+  "received_at": "2026-12-04T20:06:06Z",
+  "redaction": {
+    "applied": false,
+    "authoritative": false,
+    "original_sha256": "08df18599ab5e43fb8f36616cc7f7a9545612d7ef17ee140081a013d25937043",
+    "sanitized_sha256": "08df18599ab5e43fb8f36616cc7f7a9545612d7ef17ee140081a013d25937043"
+  },
+  "request_provenance": {
+    "compared_digest": "7f70bb5f39de8fb107b94c31708b4472050c82619877f9d9815cd07374e9fd5a",
+    "note": "no operator carrier and no transport obligation: the stored bytes are what this session supplied, and nothing compared them with what the operator wrote",
+    "witness": "model_supplied"
+  },
+  "schema_version": 1,
+  "sensitive": false,
+  "source_authority": {
+    "body_sha256": "08df18599ab5e43fb8f36616cc7f7a9545612d7ef17ee140081a013d25937043",
+    "mode": "exact",
+    "original_available": true
+  },
+  "source_kind": "user_instruction",
+  "source_sha256": "08df18599ab5e43fb8f36616cc7f7a9545612d7ef17ee140081a013d25937043",
+  "status": "ACTIVE",
+  "transport": {
+    "newline_normalization": "none",
+    "source_encoding": "utf-8",
+    "transport_transform": "none"
+  }
+}

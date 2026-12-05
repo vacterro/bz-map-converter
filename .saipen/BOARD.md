@@ -27,6 +27,7 @@
      write that field name next to a concrete id anywhere in this file. -->
 
 ## DOING
+- [/] T-1 [P2] Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-001 | owner: saipen | claim_time: 2026-12-05T03:09:38Z
 
 ## TODO
 
@@ -35,4 +36,3 @@
 - [x] T-2 [P2] # SAIHANDOFF | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-002 | owner: saipen | claim_time: 2026-12-05T02:19:31Z | closure_mode: own_patch | publication_state: pending
 
 ## BLOCKED
-- [ ] T-1 [P2] Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-001 | owner: saipen | claim_time: 2026-12-04T20:06:05Z | blocker: external acceptance pending: in-game 185 load test needs Steam branch switch (human-only); machine verification done (exact-EOF, lossless, hashes); converter installed in project+addon; docs+tool propagated to _BZDECOMP/vrv | blocker_scope: ticket

@@ -1,0 +1,38 @@
+{
+  "board_sha256": "b7a7ba6e19410b58",
+  "bound_work": "T-1",
+  "bound_work_phase": "SCOUT",
+  "created_at": "2026-12-05T03:09:03Z",
+  "findings_digest": "e6302079df91a4346bddfc38266b1951f67a39828d0c3113e84646b3ecc1bea8",
+  "gate": "core",
+  "journal_op_id": "debt.snapshot-d6b4fc3babee",
+  "log_fingerprint": "0d21eecb4a1631ca",
+  "problem_count": 0,
+  "problems": [],
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "reason": "pre-BUILD debt baseline for T-1",
+  "ruleset_fingerprint": "d193e3bbf3d9069988ef06b263a3162b7394d87db0b1103dc05fb515961a8d69",
+  "ruleset_version": 2,
+  "schema_version": 1,
+  "snapshot_id": "DEBT-000004",
+  "source_head": "ce76937d1b8a9a7cbac9dae97119f41bd6c72ac7",
+  "source_tree_fingerprint": "git-delta-v1:c66baf69a8306f3b95dfc7badb5f72b088f8de8408e933efadc4d149721a1195",
+  "state_sha256": "3a6e78e7af45b7ff",
+  "validator_protocol_version": "1",
+  "warning_count": 1,
+  "warnings": [
+    {
+      "category": "no-conformance-record",
+      "credential": false,
+      "detail": "no LOG line records a conformance run in \u00a7 1.2's fixed form (`RUN: validate.py -> PASS` or `-> FAIL`), so \u00a7 1.10's `saipen status` has nothing to report under Conformance and a cold agent must either ",
+      "detail_hash": "0f511cf104b0873e",
+      "finding_key": "76b48f23558dce11",
+      "rule_id": "unclassified",
+      "severity": "warning",
+      "subject_id": null,
+      "subject_kind": "global",
+      "subject_ref": null
+    }
+  ]
+}

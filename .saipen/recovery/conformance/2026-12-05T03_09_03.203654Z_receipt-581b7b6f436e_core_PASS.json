@@ -1,0 +1,30 @@
+{
+  "blocking_findings": {
+    "problem_count": 0,
+    "problems": [],
+    "ruleset_fingerprint": "d193e3bbf3d9069988ef06b263a3162b7394d87db0b1103dc05fb515961a8d69",
+    "ruleset_version": 2,
+    "status": "complete",
+    "warning_count": 1
+  },
+  "board_hash": "b7a7ba6e19410b58",
+  "canonical_next_command": null,
+  "content_hash": "1c8f1df1f0649570",
+  "exit_code": 0,
+  "external_actions": [],
+  "gate": "core",
+  "install_fingerprint": "install-v1:b2bf451fb9a734f0661147974660b12091c5215afdf676619659ffb0a3735384",
+  "install_home": "C:\\ProgramData\\SAI\\SAIPEN\\runtime\\0698b87e7fb06bc2",
+  "kind": "conformance_receipt",
+  "log_hash": "0d21eecb4a1631ca",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "receipt_id": "receipt-581b7b6f436e",
+  "remediation_commands": [],
+  "schema_version": 2,
+  "source_head": "ce76937d1b8a9a7cbac9dae97119f41bd6c72ac7",
+  "source_tree_fingerprint": "git-delta-v1:c66baf69a8306f3b95dfc7badb5f72b088f8de8408e933efadc4d149721a1195",
+  "state_hash": "3a6e78e7af45b7ff",
+  "timestamp_utc": "2026-12-05T03:09:03.203654Z",
+  "validator_protocol_version": "1",
+  "verdict": "PASS"
+}

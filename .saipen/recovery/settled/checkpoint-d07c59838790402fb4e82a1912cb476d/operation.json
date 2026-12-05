@@ -1,0 +1,38 @@
+{
+  "op_id": "checkpoint-d07c59838790402fb4e82a1912cb476d",
+  "operation": "checkpoint",
+  "created_at": "2026-12-05T03:08:28Z",
+  "agent": "saipen",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "238d705a37f8e5a7",
+  "preconditions": {
+    ".saipen/STATE.md": "5370b68425cf0573",
+    ".saipen/LOG.md": "74cc0744c21f91de"
+  },
+  "read_preconditions": {
+    ".saipen/BOARD.md": "3c9b018e957268ff",
+    ".saipen/logs": "tree-missing-v1"
+  },
+  "verification_policy": "core_fast",
+  "status": "COMMITTED",
+  "progress_index": 2,
+  "targets": [
+    {
+      "path": ".saipen/LOG.md",
+      "role": "log",
+      "action": "write",
+      "before_hash": "74cc0744c21f91de",
+      "after_hash": "540f6d6b2e1da1fe",
+      "applied": true
+    },
+    {
+      "path": ".saipen/STATE.md",
+      "role": "state",
+      "action": "write",
+      "before_hash": "5370b68425cf0573",
+      "after_hash": "87adafd2863771a3",
+      "applied": true
+    }
+  ]
+}

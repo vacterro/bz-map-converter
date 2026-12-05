@@ -1,0 +1,46 @@
+{
+  "op_id": "finish-7f3f806cd16742a3b55198b6be90a9ab",
+  "operation": "finish",
+  "created_at": "2026-12-05T02:41:42Z",
+  "agent": "saipen",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "ec3161e60c3e1b91",
+  "preconditions": {
+    ".saipen/STATE.md": "238cafa4c87a21e6",
+    ".saipen/BOARD.md": "dc51e8dc228c740c",
+    ".saipen/LOG.md": "56cdc7fe599e9f80"
+  },
+  "read_preconditions": {
+    ".saipen/logs": "tree-missing-v1"
+  },
+  "verification_policy": "core_fast",
+  "status": "COMMITTED",
+  "progress_index": 3,
+  "targets": [
+    {
+      "path": ".saipen/LOG.md",
+      "role": "log",
+      "action": "write",
+      "before_hash": "56cdc7fe599e9f80",
+      "after_hash": "74cc0744c21f91de",
+      "applied": true
+    },
+    {
+      "path": ".saipen/BOARD.md",
+      "role": "board",
+      "action": "write",
+      "before_hash": "dc51e8dc228c740c",
+      "after_hash": "3c9b018e957268ff",
+      "applied": true
+    },
+    {
+      "path": ".saipen/STATE.md",
+      "role": "state",
+      "action": "write",
+      "before_hash": "238cafa4c87a21e6",
+      "after_hash": "5370b68425cf0573",
+      "applied": true
+    }
+  ]
+}

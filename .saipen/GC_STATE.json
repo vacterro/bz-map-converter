@@ -16,7 +16,8 @@
   "unknown_policy": "KEEP"
  },
  "counted_done": [
-  "T-2"
+  "T-2",
+  "T-3"
  ],
  "maintenance": {
   "blockers": [],

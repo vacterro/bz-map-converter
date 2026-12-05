@@ -1,0 +1,45 @@
+{
+  "blocking_findings": {
+    "problem_count": 1,
+    "problems": [
+      {
+        "category": null,
+        "credential": false,
+        "detail": "improve report [improve-report] -- .saipen\\improve\\imp-vacterro-bz-map-converter-20261205-1\\saipen-01\\saipen_improve_SAIPEN.md: source_tree_fingerprint git-delta-v1:c66baf69a83... != current tree git-",
+        "detail_hash": "c3584343b311d918",
+        "finding_key": "76b48f23558dce11",
+        "rule_id": "unclassified",
+        "severity": "problem",
+        "subject_id": null,
+        "subject_kind": "global",
+        "subject_ref": null
+      }
+    ],
+    "ruleset_fingerprint": "d193e3bbf3d9069988ef06b263a3162b7394d87db0b1103dc05fb515961a8d69",
+    "ruleset_version": 2,
+    "status": "complete",
+    "warning_count": 1
+  },
+  "board_hash": "1a1bbf8e37ba5df8",
+  "canonical_next_command": "saipen improve reconcile imp-vacterro-bz-map-converter-20261205-1",
+  "content_hash": "8c6d0031bdb9acef",
+  "exit_code": 1,
+  "external_actions": [],
+  "gate": "core",
+  "install_fingerprint": "install-v1:b2bf451fb9a734f0661147974660b12091c5215afdf676619659ffb0a3735384",
+  "install_home": "C:\\ProgramData\\SAI\\SAIPEN\\runtime\\0698b87e7fb06bc2",
+  "kind": "conformance_receipt",
+  "log_hash": "f9adbe6173f4c003",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "receipt_id": "receipt-60b132cdc023",
+  "remediation_commands": [
+    "saipen improve reconcile imp-vacterro-bz-map-converter-20261205-1"
+  ],
+  "schema_version": 2,
+  "source_head": "33c1fca344e86a705b16854432273f6c3d91c6c0",
+  "source_tree_fingerprint": "git-delta-v1:6b1a053f17eaa38e9a46487b78b0a9cfd226199212549ca6eb91dd4a1993f347",
+  "state_hash": "39093e899aecf0a9",
+  "timestamp_utc": "2026-12-05T02:34:00.423903Z",
+  "validator_protocol_version": "1",
+  "verdict": "FAIL"
+}

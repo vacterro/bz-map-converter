@@ -4,7 +4,7 @@
 # build receipt with SHA-256 checksums.
 param(
     [string]$Python = "python",
-    [string]$Version = "0.0.1",
+    [string]$Version = "0.0.2",
     [switch]$SkipTests
 )
 $ErrorActionPreference = "Stop"

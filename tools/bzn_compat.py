@@ -60,8 +60,8 @@ def header(data: bytes) -> tuple[int, bool]:
     match = HEADER.match(data)
     if not match:
         raise ConversionError("Expected a BZN version/saveType/binarySave header.")
-    if int(match[1]) not in (1196, 1197, 1200) or int(match[2]) != 0:
-        raise ConversionError("Only reviewed BZN versions 1196, 1197 and 1200 (saveType 0) are supported.")
+    if int(match[1]) not in (1196, 1197, 1200, 1203) or int(match[2]) != 0:
+        raise ConversionError("Only reviewed BZN versions 1196, 1197, 1200 and 1203 (saveType 0) are supported.")
     return match.end(), match[3] == b"true"
 
 

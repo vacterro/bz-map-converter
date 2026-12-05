@@ -59,3 +59,20 @@ Nothing else changes.
   behavior difference we have not observed (no evidence of one; the live 185
   parse is the direct counter-evidence).
 - NO risk: none technically; convenience only.
+
+
+---
+
+## Resolution (v0.0.2)
+
+Decision delegated to the agent by goal authority (DEC line in the SAIPEN
+LOG, 2026-12-05): **YES** — 1203 accepted as a conversion source.
+
+- Gate change: `tools/bzn_compat.py` version tuple now
+  `(1196, 1197, 1200, 1203)`; strict record shapes untouched.
+- Regression pair: new binary/text 1203 fixtures FAILed against the previous
+  engine and PASS after the change; 1195/1204 refusal control stayed green
+  on both sides.
+- Real-map evidence: Lilypad.bzn (1203, 36,053 B) converts to 185 and
+  restores byte-exactly; sidecar records source version 1203.
+- Shipped in v0.0.2.

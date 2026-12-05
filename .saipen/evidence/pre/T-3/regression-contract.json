@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "command": [
+  "C:\\Users\\vacster\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "-m",
+  "unittest",
+  "tests.test_parity",
+  "-v"
+ ],
+ "format": "unittest",
+ "context": [
+  "app/__init__.py",
+  "app/engine.py",
+  "app/service.py",
+  "app/version.py",
+  "tests/__init__.py",
+  "tests/fixtures.py",
+  "tests/test_parity.py",
+  "tools/bzn_compat.py",
+  "tools/ter_v6_to_v5.py"
+ ],
+ "oracle_files": [
+  "tests/test_parity.py"
+ ],
+ "subject_files": [
+  "tools/bzn_compat.py"
+ ],
+ "before": {
+  "tools/bzn_compat.py": ".saipen/evidence/pre/T-3/bzn_compat.py"
+ },
+ "timeout": 240
+}

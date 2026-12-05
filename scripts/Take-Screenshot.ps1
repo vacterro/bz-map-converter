@@ -3,7 +3,7 @@
 param([string]$Exe, [int]$WaitSeconds = 8)
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot | Split-Path
-if (-not $Exe) { $Exe = Join-Path $root "dist\BZN_Map_Compatibility_Converter_v0.0.1\BZN_Map_Compatibility_Converter.exe" }
+if (-not $Exe) { $Exe = Join-Path $root "dist\BZN_Map_Compatibility_Converter_v0.0.2\BZN_Map_Compatibility_Converter.exe" }
 
 Start-Process -FilePath $Exe | Out-Null
 $window = $null

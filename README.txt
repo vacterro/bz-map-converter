@@ -1,4 +1,4 @@
-BZN MAP COMPATIBILITY CONVERTER v0.0.1
+BZN MAP COMPATIBILITY CONVERTER v0.0.2
 ======================================
 
 Makes newer Battlezone Combat Commander maps work on the public

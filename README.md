@@ -74,7 +74,7 @@ The example shows a complete map-folder conversion. Original filenames and the r
 | Format / feature | Support |
 | --- | --- |
 | Game target | **Battlezone Combat Commander 2.0.185 (Public)** |
-| BZN map versions | 1196, 1197, 1200 (reviewed layouts only) |
+| BZN map versions | 1196, 1197, 1200, 1203 (reviewed layouts only) |
 | Save type | `saveType = 0` |
 | BZN encoding | Binary and text |
 | Later craft fields | `ejectRatio` and reviewed `isDamped` layouts |

@@ -27,6 +27,7 @@
      write that field name next to a concrete id anywhere in this file. -->
 
 ## DOING
+- [/] T-3 [P2] Engine: widen reviewed BZN whitelist with 1203 (newest 2.0.206+ editors) -- evidence: strict parse of Lilypad.bzn clean (kinds 0-12 identical to 1196 corpus), byte-exact roundtrip via sidecar, live 2.0.185 log parsed bzn 1203 through to terrain; needs owner review + regression fixtures (tools/bzn_compat.py is the reviewed engine) | regression: required | verify: engine converts a real 1203 map to 185 with byte-exact restoration and the full suite stays green | owner: saipen | claim_time: 2026-12-05T02:38:58Z | regression_evidence: executed
 
 ## TODO
 
@@ -34,5 +35,4 @@
 - [x] T-2 [P2] # SAIHANDOFF | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-002 | owner: saipen | claim_time: 2026-12-05T02:19:31Z | closure_mode: own_patch | publication_state: pending
 
 ## BLOCKED
-- [ ] T-3 [P2] Engine: widen reviewed BZN whitelist with 1203 (newest 2.0.206+ editors) -- evidence: strict parse of Lilypad.bzn clean (kinds 0-12 identical to 1196 corpus), byte-exact roundtrip via sidecar, live 2.0.185 log parsed bzn 1203 through to terrain; needs owner review + regression fixtures (tools/bzn_compat.py is the reviewed engine) | regression: required | verify: engine converts a real 1203 map to 185 with byte-exact restoration and the full suite stays green | blocker: owner decision required: widen reviewed engine whitelist with 1203 (one-line gate tools/bzn_compat.py:63 + regression fixtures). Decision brief with evidence, risk both ways and the exact YES/NO consequences: docs/DECISION-1203.md. Blocking because the engine is reviewed code and the acceptance set is the owner's call | blocker_scope: ticket
 - [ ] T-1 [P2] Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-001 | owner: saipen | claim_time: 2026-12-04T20:06:05Z | blocker: external acceptance pending: in-game 185 load test needs Steam branch switch (human-only); machine verification done (exact-EOF, lossless, hashes); converter installed in project+addon; docs+tool propagated to _BZDECOMP/vrv | blocker_scope: ticket

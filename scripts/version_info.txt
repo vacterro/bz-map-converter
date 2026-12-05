@@ -16,11 +16,11 @@ VSVersionInfo(
       StringTable('040904B0', [
         StringStruct('CompanyName', 'VRV Tools'),
         StringStruct('FileDescription', 'BZN Map Compatibility Converter'),
-        StringStruct('FileVersion', '0.0.1.0'),
+        StringStruct('FileVersion', '0.0.2.0'),
         StringStruct('InternalName', 'BZN_Map_Compatibility_Converter'),
         StringStruct('OriginalFilename', 'BZN_Map_Compatibility_Converter.exe'),
         StringStruct('ProductName', 'BZN Map Compatibility Converter'),
-        StringStruct('ProductVersion', '0.0.1.0'),
+        StringStruct('ProductVersion', '0.0.2.0'),
       ]),
     ]),
     VarFileInfo([VarStruct('Translation', [1033, 1200])]),

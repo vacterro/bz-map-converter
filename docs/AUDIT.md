@@ -94,3 +94,23 @@ Verdict: **PASS.**
    operator's branch switch (SAIPEN T-1) — NOT_TESTED here.
 4. Tk text antialiasing is not controllable; the UI reports the limit rather
    than working around it.
+
+
+## v0.0.2 addendum — BZN 1203 acceptance (T-3)
+
+Scope: the one-line version-gate widening in `tools/bzn_compat.py`.
+
+- Regression pair (VERIFY-ORACLE-01): the 1203 binary/text fixtures failed
+  against the pre-change engine (recorded refusal, exit nonzero) and pass
+  after the change; the 1195/1204 refusal control stayed green on both
+  sides, so the gate still refuses unreviewed versions.
+- Strict record shapes are untouched; a 1203 binary using newer unreviewed
+  records is still rejected, never mis-converted.
+- Real map: Lilypad.bzn (1203, 36,053 B) converts and restores byte-exactly
+  through the production engine; the sidecar records source version 1203.
+- Full suite: 34/34; packaged `--self-test` exercises a 1203 map.
+
+Verdict: **PASS.**
+
+The earlier limitation "BZN 1203 refused" is resolved by this addendum;
+the remaining limitations (unsigned EXE, pending in-game acceptance) stand.

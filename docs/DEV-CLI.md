@@ -12,7 +12,7 @@ This tool makes a separate copy of the map and removes only the recognized extra
 - The converted map keeps its original filename.
 - Terrain, geometry, objects, paths and other unrelated map data are preserved.
 - You can convert a single map or a complete map pack.
-- Both text and binary BZN versions 1196, 1197 and 1200 are supported (`saveType = 0`). Other versions are rejected.
+- Both text and binary BZN versions 1196, 1197, 1200 and 1203 are supported (`saveType = 0`). Other versions are rejected.
 
 ## 2. What do I need?
 

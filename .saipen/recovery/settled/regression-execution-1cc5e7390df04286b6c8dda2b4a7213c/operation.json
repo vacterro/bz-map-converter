@@ -1,0 +1,71 @@
+{
+  "op_id": "regression-execution-1cc5e7390df04286b6c8dda2b4a7213c",
+  "operation": "regression_execution",
+  "created_at": "2026-12-05T02:35:31Z",
+  "agent": "saipen",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "07e5d574034ce5fa",
+  "preconditions": {
+    ".saipen/STATE.md": "3e10ccc13b99abb6",
+    ".saipen/BOARD.md": "88aabdc731f35bb4",
+    ".saipen/LOG.md": "7c1f3d3e7de585ad"
+  },
+  "read_preconditions": {
+    ".saipen/logs": "tree-missing-v1",
+    ".": "source-identity-v1:bef273c322d1db4c6757ffead8d05896ec4eebb86ebc6951cf6bf2c7c3708042",
+    "tools/ter_v6_to_v5.py": "597dddff31c20df4",
+    "tools/bzn_compat.py": "e9251e1d77d5a27a",
+    "tests/test_parity.py": "22b2c0b864bef113",
+    "tests/fixtures.py": "9af85ee4ddbe05e3",
+    "tests/__init__.py": "e3b0c44298fc1c14",
+    "app/version.py": "234f207517fe328e",
+    "app/service.py": "be9e8029c51b0a0b",
+    "app/engine.py": "41f0ca2f5d4da7e5",
+    "app/__init__.py": "e3b0c44298fc1c14",
+    ".saipen/evidence/pre/T-3/regression-contract.json": "0c12da5ef670ef42",
+    ".saipen/evidence/pre/T-3/bzn_compat.py": "9d10031931f588af"
+  },
+  "verification_policy": "core_fast",
+  "status": "COMMITTED",
+  "progress_index": 4,
+  "targets": [
+    {
+      "path": ".saipen/evidence/regression/regression-execution-1cc5e7390df04286b6c8dda2b4a7213c.json",
+      "role": "generic",
+      "action": "write",
+      "before_hash": "",
+      "after_hash": "8a642d7af4e29255",
+      "applied": true
+    },
+    {
+      "path": ".saipen/LOG.md",
+      "role": "log",
+      "action": "write",
+      "before_hash": "7c1f3d3e7de585ad",
+      "after_hash": "488404064776830f",
+      "applied": true
+    },
+    {
+      "path": ".saipen/BOARD.md",
+      "role": "board",
+      "action": "write",
+      "before_hash": "88aabdc731f35bb4",
+      "after_hash": "43cc327c4228ee5c",
+      "applied": true
+    },
+    {
+      "path": ".saipen/STATE.md",
+      "role": "state",
+      "action": "write",
+      "before_hash": "3e10ccc13b99abb6",
+      "after_hash": "76ff4f590a6c3005",
+      "applied": true
+    }
+  ],
+  "receipt_metadata": {
+    "ticket_id": "T-3",
+    "regression_record": ".saipen/evidence/regression/regression-execution-1cc5e7390df04286b6c8dda2b4a7213c.json",
+    "regression_sha256": "8a642d7af4e29255800aac49f4646c709504bbc4d0e62be4b0033f0d0fc0c853"
+  }
+}

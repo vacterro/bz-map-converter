@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.0.2 — 2026-12-05
+
+- BZN version 1203 (written by 2.0.206+ editors) is now accepted as a
+  conversion source, next to 1196/1197/1200. Strict record shapes are
+  unchanged: a 1203 binary that uses newer, unreviewed records is still
+  refused, never silently mis-converted. Restore returns the exact 1203
+  bytes via the sidecar (source version recorded).
+- Regression pair recorded: the new 1203 fixtures failed against the
+  previous engine and pass with the one-line gate change; 1195/1204 stay
+  refused.
+- Verified on the real map: Lilypad.bzn (1203, 36,053 B) converts and
+  restores byte-exactly through the production engine.
+- Packaged `--self-test` now exercises a 1203 map end to end.
+
 ## v0.0.1 — 2026-12-04
 
 Initial release.

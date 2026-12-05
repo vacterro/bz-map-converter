@@ -77,6 +77,18 @@ class TestSingleMapParity(ParityBase):
     def test_binary_1200_modern_damped(self):
         self.run_case(fixtures.binary_map(1200, modern=True), "a1200.bzn")
 
+    def test_binary_1203_modern(self):
+        self.run_case(fixtures.binary_map(1203, modern=True), "a1203.bzn")
+
+    def test_text_1203(self):
+        self.run_case(fixtures.text_map(1203, modern=True), "text1203.bzn")
+
+    def test_unsupported_version_refused(self):
+        for version in (1195, 1204):
+            with self.assertRaises(bzn.ConversionError):
+                bzn.convert_map(fixtures.binary_map(version, modern=True),
+                                target="185")
+
     def test_binary_legacy_craft(self):
         self.run_case(fixtures.binary_map(1196, modern=False), "legacy.bzn")
 

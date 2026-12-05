@@ -34,6 +34,13 @@ def self_test() -> int:
         restored, _ = bzn.restore_map(converted, proof)
         results["restore_exact"] = restored == data
 
+        # v1203 (newest editor format) passes the same reviewed gate.
+        data1203 = build_binary_bzn(1203)
+        out1203, proof1203 = bzn.convert_map(data1203, "185")
+        results["v1203_converted"] = len(out1203) < len(data1203)
+        back1203, _ = bzn.restore_map(out1203, proof1203)
+        results["v1203_restore_exact"] = back1203 == data1203
+
         # TER v6 downgrade: header version, cluster walk, exact EOF.
         ter_v6 = build_ter_v6()
         downgraded = ter.convert(ter_v6)
@@ -42,6 +49,7 @@ def self_test() -> int:
         results["ter_shrunk"] = len(downgraded) == len(ter_v6) - 64 * 4
 
     ok = all([results["converted_shrunk"], results["restore_exact"],
+              results["v1203_converted"], results["v1203_restore_exact"],
               results["ter_v5"], results["ter_clusters"], results["ter_shrunk"],
               results["inspect"]["later_crafts"] >= 1])
     print(json.dumps({"self_test": "PASS" if ok else "FAIL", "results": {
@@ -50,8 +58,9 @@ def self_test() -> int:
     return 0 if ok else 1
 
 
-def build_binary_bzn() -> bytes:
-    """A minimal but structurally valid binary BZN 1196 map with one craft
+def build_binary_bzn(version: int = 1196) -> bytes:
+    """A minimal but structurally valid binary BZN map (reviewed grammar,
+    default 1196; 1203 passes the same gate) with one craft
     whose physics prefix carries ejectRatio, plus one isDamped record.
     Layout mirrors the reviewed grammar: mission string, three mission
     records, object count, one GameObject (unnamed craft), and the reviewed

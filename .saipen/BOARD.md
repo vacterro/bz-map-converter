@@ -27,11 +27,11 @@
      write that field name next to a concrete id anywhere in this file. -->
 
 ## DOING
-- [/] T-1 [P2] Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-001 | owner: saipen | claim_time: 2026-12-05T03:09:38Z
 
 ## TODO
 
 ## DONE
+- [x] T-1 [P2] Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-001 | owner: saipen | claim_time: 2026-12-05T03:09:38Z | closure_mode: own_patch | publication_state: pending
 - [x] T-3 [P2] Engine: widen reviewed BZN whitelist with 1203 (newest 2.0.206+ editors) -- evidence: strict parse of Lilypad.bzn clean (kinds 0-12 identical to 1196 corpus), byte-exact roundtrip via sidecar, live 2.0.185 log parsed bzn 1203 through to terrain; needs owner review + regression fixtures (tools/bzn_compat.py is the reviewed engine) | regression: required | verify: engine converts a real 1203 map to 185 with byte-exact restoration and the full suite stays green | owner: saipen | claim_time: 2026-12-05T02:41:33Z | regression_evidence: executed | closure_mode: own_patch | publication_state: pending
 - [x] T-2 [P2] # SAIHANDOFF | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-002 | owner: saipen | claim_time: 2026-12-05T02:19:31Z | closure_mode: own_patch | publication_state: pending
 

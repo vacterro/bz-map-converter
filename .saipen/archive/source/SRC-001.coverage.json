@@ -1,0 +1,14 @@
+{
+  "requirements": {
+    "SRC-001:R001": {
+      "actionable": true,
+      "class": "requirement",
+      "disposition": "VERIFIED",
+      "evidence": "T-1 closed with verification evidence in LOG: verify -> PASS [target: T-1] conf: high -- installed client FileVersion 2.0.185 (battlezone2.exe sha 2319fb1c\u2026); operator session log Battlezone 2026-12-04 22.02.32.4812.log (sha 91b36a8b\u2026) header 'Battlezone Combat Commander 2.0.185', loaded Lilypad.TRN -> 'Terrain Loaded. World is from 4096x4096' -> LoadObjects -> LoadDLL -> Finished -> COCKPIT -> MISSION -> RUN, ~14.5 min play, QUIT; loaded map",
+      "text": "Lilypad 185 fix: reverse TER v6->v5 (dumps 185/200), convert Lilypad.TER, install, verify",
+      "verification": "the Work this request created reached its own verification gate; see the T-1 VERIFY cycle in .saipen/LOG.md",
+      "work": "T-1"
+    }
+  },
+  "schema_version": 1
+}

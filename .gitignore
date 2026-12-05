@@ -35,3 +35,5 @@ __pycache__/
 # Operator-dropped community reference tools (third-party, local study only)
 /Bzn1203To1192/
 /TerV6ToV5/
+# ZAICODE session artifacts (local)
+/.zaicode/

@@ -1,0 +1,35 @@
+{
+  "op_id": "improve-admit-cdf08073935444f4b68b4523fa7634ca",
+  "operation": "improve_admit",
+  "created_at": "2026-12-05T02:57:30Z",
+  "agent": "saipen-03",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "a4fe591146f32846",
+  "preconditions": {
+    ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/MANIFEST.md": "661dee2c9e516f8f",
+    ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/saipen-03/saipen_improve_SAIPEN.md": ""
+  },
+  "read_preconditions": {},
+  "verification_policy": "improve_atomic_file",
+  "status": "COMMITTED",
+  "progress_index": 2,
+  "targets": [
+    {
+      "path": ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/MANIFEST.md",
+      "role": "manifest",
+      "action": "write",
+      "before_hash": "661dee2c9e516f8f",
+      "after_hash": "28cd4f38acba20f0",
+      "applied": true
+    },
+    {
+      "path": ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/saipen-03/saipen_improve_SAIPEN.md",
+      "role": "report",
+      "action": "write",
+      "before_hash": "",
+      "after_hash": "e745c57e788c5b6f",
+      "applied": true
+    }
+  ]
+}

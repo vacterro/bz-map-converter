@@ -1,0 +1,26 @@
+{
+  "op_id": "sweep-e63c4fad99ce46408331b68191d18e83",
+  "operation": "sweep",
+  "created_at": "2026-12-05T02:53:38Z",
+  "agent": "saipen",
+  "project_identity": "v:\\___vac\\__k\\__code\\_misc\\_bz_map_converter",
+  "project_lineage": "lineage-a36657c8308c4dc5acccde2f6f9b4d27",
+  "semantic_payload_hash": "1c84d6e07a23b731",
+  "preconditions": {
+    ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/SWEEP.md": "4fa77e89ff831b4a"
+  },
+  "read_preconditions": {},
+  "verification_policy": "improve_atomic_file",
+  "status": "COMMITTED",
+  "progress_index": 1,
+  "targets": [
+    {
+      "path": ".saipen/improve/imp-vacterro-bz-map-converter-20261205-1/SWEEP.md",
+      "role": "sweep",
+      "action": "write",
+      "before_hash": "4fa77e89ff831b4a",
+      "after_hash": "f20299daa07b5d64",
+      "applied": true
+    }
+  ]
+}

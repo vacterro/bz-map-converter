@@ -27,7 +27,7 @@
      write that field name next to a concrete id anywhere in this file. -->
 
 ## DOING
-- [/] T-2 [P2] # SAIHANDOFF | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-002 | owner: saipen | claim_time: 2026-12-04T20:58:58Z
+- [/] T-2 [P2] # SAIHANDOFF | verify: the requested change is present and demonstrated against the user own description of it | request_witness: model_supplied | source_receipts: SRC-002 | owner: saipen | claim_time: 2026-12-05T02:13:50Z
 
 ## TODO
 - [ ] T-3 [P2] Engine: widen reviewed BZN whitelist with 1203 (newest 2.0.206+ editors) -- evidence: strict parse of Lilypad.bzn clean (kinds 0-12 identical to 1196 corpus), byte-exact roundtrip via sidecar, live 2.0.185 log parsed bzn 1203 through to terrain; needs owner review + regression fixtures (tools/bzn_compat.py is the reviewed engine) | regression: required | verify: engine converts a real 1203 map to 185 with byte-exact restoration and the full suite stays green

@@ -25,10 +25,14 @@ Scope: engine parity, restore chain, filesystem safety.
 - Preflight: a pack is fully planned in memory (classification, TER v6
   detection, output-name collision loop) before any file is written; a bad map
   aborts the whole job with zero output.
-- Terrain downgrade (`ter_v6_to_v5.py`) is lossless by construction: v6 is
-  exactly v5 plus a trailing 4-byte field per cluster; all 16384 fields in the
-  reference map were zero and the 209 engine itself zeroes them for version
-  < 6.
+- Terrain downgrade (`ter_v6_to_v5.py`) preserves every v5 byte: v6 is
+  exactly v5 plus a trailing 4-byte field per cluster (per-cluster texture
+  layer overrides — `m_LayerConfig` in the newer engine). In the reference
+  map all 16384 fields were zero and the 209 engine itself zeroes them for
+  version < 6, so the reference conversion is lossless; a v6 map that used
+  layer overrides loses those overrides in v5, which has no such field —
+  the layers fall back to standard v5 tiling (the same outcome as the
+  community TerV6ToV5 tool).
 - Test suite: 31/31 (parity 9, service 16, GUI 6).
 
 Verdict: **PASS.**
@@ -61,15 +65,18 @@ Verdict: **PASS.**
 
 Scope: packaging, portability, receipts, measurements.
 
-- Distribution is a single onefile EXE (12,527,847 B) plus README and licenses;
+- Distribution is a single onefile EXE (12,555,104 B) plus README and licenses;
   extracts and runs with no install, no admin, no network.
 - `--self-test` exercises the frozen engine end to end (convert + restore +
   TER roundtrip) and exits nonzero on failure; it passed in a fresh temp
   extract of the shipped ZIP.
 - Onefile windowed note handled: the test finds the child process that owns
   the window (the bootloader parent has no title).
-- Measured on the release build: cold window 2364 ms (includes onefile
-  extraction), working set 36.2 MiB, idle CPU 0.047 s over a 5 s sample.
+- Measured on the final shipped binary (test run 2026-12-05): cold window
+  1721 ms (includes onefile extraction), working set 41.1 MiB, idle CPU
+  0.016 s over a 5 s sample. One earlier sample showed 19 s cold start —
+  Windows Defender scanning the freshly built EXE, not the app; repeat runs
+  on the same binary are 1.3–2.4 s.
 - Receipts: `dist/build-receipt.json` (hashes of exe, ZIP, engine, TER tool)
   and `dist/test-receipt.json` (extract, self-test, GUI, measurements).
 - Screenshot of the real window shipped at `docs/screenshot.png`.

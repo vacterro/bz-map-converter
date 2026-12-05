@@ -32,3 +32,6 @@
 __pycache__/
 *.py[cod]
 # <<< project publish rules <<<
+# Operator-dropped community reference tools (third-party, local study only)
+/Bzn1203To1192/
+/TerV6ToV5/

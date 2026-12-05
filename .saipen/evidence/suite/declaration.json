@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "kind": "saipen-suite-declaration",
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests"
+  ],
+  "command_sha256": "2144808fda7942949119631424de3342581574672de49a9902763bbf347a9d57",
+  "timeout_s": 3600,
+  "declared_utc": "2026-12-05T02:19:26Z",
+  "inputs": []
+}
